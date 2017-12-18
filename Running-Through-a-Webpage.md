@@ -10,6 +10,6 @@ To run this program through a webpage:
 [[https://github.com/ShawnROGrady/SortedDoubleLinkedList/blob/master/images/starting-screen.png]]
 
 
-After the following the above steps you're good to go! 
+After following the above steps you're good to go! 
 
 
